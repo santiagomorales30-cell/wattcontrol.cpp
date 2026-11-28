@@ -1,3 +1,4 @@
+// Validacion de textos con empty(), length(), size() y at(0)
 #include <iostream>
 #include <iomanip>
 #include <string>
