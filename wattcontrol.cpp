@@ -3,7 +3,7 @@
 #include <iomanip>
 #include <string>
 #include <cctype>
-
+// Sobrecarga de costo() y reporte semanal con proyeccion mensual
 using namespace std;
 
 #define HORAS_DIA 24
